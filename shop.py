@@ -27,3 +27,6 @@ def apply_coupon(price):
 
 def in_stock(stock, sku):
     return stock.get(sku, 0) > 0
+
+def format_price(price):
+    return f"{price:,} Toman"
